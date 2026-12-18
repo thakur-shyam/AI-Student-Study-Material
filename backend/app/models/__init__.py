@@ -1,0 +1,33 @@
+from app.models.entities import (
+    ArchitectureDiagram,
+    Chapter,
+    Conversation,
+    Diagram,
+    Document,
+    DocumentChunk,
+    DocumentEmbedding,
+    DocumentPage,
+    GeneratedNote,
+    Message,
+    SavedMaterial,
+    Subject,
+    User,
+    Wireframe,
+)
+
+__all__ = [
+    "User",
+    "Subject",
+    "Chapter",
+    "Document",
+    "DocumentPage",
+    "DocumentChunk",
+    "DocumentEmbedding",
+    "Conversation",
+    "Message",
+    "GeneratedNote",
+    "Diagram",
+    "Wireframe",
+    "ArchitectureDiagram",
+    "SavedMaterial",
+]
